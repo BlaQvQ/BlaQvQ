@@ -5,7 +5,7 @@ I'm a computer science student at Częstochowa University of Technology (softwar
 ## Projects
 
 - [MemoryHacker_Inz](https://github.com/BlaQvQ/MemoryHacker_Inz): 2D narrative adventure game in Unity 6 (C#), my engineering thesis. Four endings depending on player choices, boss AI with wall avoidance and dash, checkpoint system keeping game state between scenes.
-- PONG game on the STM32F429I-DISC1 board (STM32CubeIDE).
+- [stm32f429-pong](https://github.com/BlaQvQ/stm32f429-pong): PONG game on the STM32F429I-DISC1 board (C, STM32CubeIDE).
 
 ## Skills
 
