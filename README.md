@@ -12,7 +12,7 @@ I'm a computer science student at Częstochowa University of Technology (softwar
 - Main languages: C#, C++, Java
 - Other languages (basics): Python, JavaScript, SQL, Assembly
 - Tools: Unity, Git, Maven, JUnit 5, STM32CubeIDE, Enterprise Architect, Blender, OpenGL
-- 
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/jakubblada/)
