@@ -15,4 +15,4 @@ I'm a computer science student at Częstochowa University of Technology (softwar
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/jakubblada/)
+[LinkedIn](www.linkedin.com/in/jakub-blada-6162ab455/)
